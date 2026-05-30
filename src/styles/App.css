@@ -1,0 +1,91 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 40px 20px;
+	color: #333;
+}
+
+header {
+	width: 90%;
+	max-width: 1000px;
+	display: flex;
+	padding: 20px;
+	justify-content: center;
+	margin-bottom: 20px;
+	background: rgba(255, 255, 255, 1);
+	border-radius: 10px;
+}
+
+.menu {
+	display: flex;
+	gap: 15px;
+}
+
+main {
+	background: white;
+	padding: 3rem;
+	border-radius: 15px;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+	text-align: center;
+	width: 90%;
+	max-width: 1000px;
+	min-height: 600px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.menu button {
+	background-color: #eee;
+	color: #333;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 0.95rem;
+	font-weight: 600;
+	transition: all 0.3s ease;
+}
+
+.menu button:hover {
+	background-color: #ddd;
+	transform: translateY(-2px);
+}
+
+.menu button.active {
+	background-color: #3498db;
+	color: white;
+	box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+h1 {
+	margin-bottom: 1.5rem;
+	color: #2c3e50;
+	font-size: 2.2rem;
+}
+
+p {
+	line-height: 1.6;
+	margin-bottom: 1.2rem;
+	font-size: 1.1rem;
+}
+
+.contenido img {
+	max-width: 500px;
+	width: 100%;
+	height: auto;
+	border-radius: 12px;
+	display: block;
+	margin: 2rem auto;
+	box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
